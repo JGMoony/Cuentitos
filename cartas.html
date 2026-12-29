@@ -10,7 +10,12 @@
 <body>
     <nav class="navbar">
         <div class="contenido-navbar">
-            <a class="navbar-brand" href="index.html">To mimir</a>
+            <a class="navbar-brand" href="index.html">
+                <svg class="brand-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+                <span>To mimir</span>
+            </a>
             <div class="nav-links">
                 <a class="nav-link" href="index.html">Inicio</a>
                 <a class="nav-link" href="cuentitos.html">Cuentitos</a>
@@ -52,6 +57,7 @@
             </div>
         </section>
 
+        <section class="grid-sobres">
         <div class="sobre" onclick="abrirCarta('carta4')">
                 <div class="sobre-contenido">
                     <div class="sello">✨</div>
@@ -60,12 +66,19 @@
                 </div>
             </div>
 
-        <section class="grid-sobres">
             <div class="sobre" onclick="abrirCarta('carta5')">
                 <div class="sobre-contenido">
                     <div class="sello">🤍</div>
                     <h3>Feliz Navidad</h3>
                     <p class="fecha-auto">24 de diciembre, 2026</p>
+                </div>
+            </div>
+
+            <div class="sobre" onclick="abrirCarta('carta6')">
+                <div class="sobre-contenido">
+                    <div class="sello">✨</div>
+                    <h3>20's</h3>
+                    <p class="fecha-auto">29 de diciembre, 2026</p>
                 </div>
             </div>
         </section>
@@ -105,7 +118,11 @@
             },
             carta5: {
                 fecha: "24 de diciembre, 2026",
-                texto: "Hola mi corazón,\n\n No se si leeras esto. Mi idea es que lo leas sin yo tener que decirte que esto está aquí, así que si por curiosidad entras a leer esto... \n Quiero que sepas que te amo con todo mi corazón y que siempre te voy a recordar con cariño. \n\n A veces la vida nos lleva por caminos distintos y aunque me duele pensar en un futuro sin ti, quiero que sepas que siempre tendrás un lugar especial en mi corazón. \n\n Gracias por todos los momentos hermosos que compartimos, por las risas, los abrazos y los besos. Gracias por enseñarme a amar y a ser amada. \n Feliz Navidad. \n\n Con todo mi amor,\n Lis."
+                texto: "Hola mi corazón,\n\n No se si leeras esto. Mi idea es que lo leas sin yo tener que decirte que esto está aquí, así que si por curiosidad entras a leer esto... \n Quiero que sepas que te amo con todo mi corazón y que siempre te voy a recordar con cariño. \n\n A veces la vida nos lleva por caminos distintos y aunque me duele pensar en un futuro sin ti, quiero que sepas que siempre tendrás un lugar especial en mi corazón. \n\n Gracias por todos los momentos hermosos que compartimos, por las risas, los abrazos y los besos. Gracias por enseñarme a amar y a ser amada. \n Feliz Navidad."
+            },
+            carta6: {
+                fecha: "29 de diciembre, 2026",
+                texto: "Hola mi corazón,\n\n Hoy es un día especial, no solo porque celebramos tu cumpleaños, sino porque también celebramos la increíble persona que eres. Quiero aprovechar este momento para recordarte lo mucho que significas para mí y lo agradecida que estoy por tenerte en mi vida.\n\n Cada día contigo es una aventura, y me siento afortunada de poder compartir risas, sueños y momentos inolvidables a tu lado. Tu bondad, tu inteligencia y tu sentido del humor hacen que cada día sea mejor. \n\n En este nuevo año de vida, deseo que todos tus sueños se hagan realidad y que encuentres felicidad en cada paso que tomes. Que nunca te falten razones para sonreír y que siempre tengas a alguien a tu lado que te apoye y te ame.\n\n Feliz cumpleaños. Te amo más de lo que las palabras pueden expresar."
             }
         }
 

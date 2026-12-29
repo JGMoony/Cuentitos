@@ -42,6 +42,20 @@ text-decoration: none;
 color: #F7F6E4;
 font-size: 1.3rem;
 font-family: 'Helvetica', sans-serif;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+
+.brand-moon {
+flex-shrink: 0;
+opacity: 0.9;
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.navbar-brand:hover .brand-moon {
+transform: rotate(-12deg);
+opacity: 1;
 }
 
 .nav-link{
@@ -296,3 +310,13 @@ footer p{
         padding: 8px 10px;
     }
 }   }
+
+@media (prefers-reduced-motion: reduce) {
+    .brand-moon {
+        transition: none;
+    }
+
+    .navbar-brand:hover .brand-moon {
+        transform: none;
+    }
+}
